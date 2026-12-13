@@ -1,13 +1,11 @@
 {
-	"id": "com.weather-sensors",
+	"id": "se.lindella.weather-sensors",
 	"sdk": 3,
 	"name": {
-		"en": "Wireless Weather Sensors",
-		"nl": "Draadloze Weersensoren"
+		"en": "Wireless Weather Sensors - WH2"
 	},
 	"description": {
-		"en": "Reads data from several brands of wireless weather sensors.",
-		"nl": "Leest data van verschillende merken draadloze weersensoren."
+		"en": "Reads data from several brands of wireless weather sensors."
 	},
 	"brandColor": "#3E8EFE",
 	"keywords": [
@@ -52,6 +50,10 @@
 			{
 				"name": "Artur Łukowski",
 				"email": "arlukowski@gmail.com"
+			},
+			{
+				"name": "Mats Lindell",
+				"email": "mats@lindella.se"
 			}
 		]
 	},
@@ -104,8 +106,7 @@
 		{
 			"id": "sensor",
 			"name": {
-				"en": "Weather sensor",
-				"nl": "Weer sensor"
+				"en": "Weather sensor"
 			},
 			"class": "sensor",
 			"capabilities": [],
@@ -117,8 +118,7 @@
 				{
 					"type": "group",
 					"label": {
-						"en": "Sensor information",
-						"nl": "Sensor informatie"
+						"en": "Sensor information"
 					},
 					"children": [
 						{
@@ -141,8 +141,7 @@
 							"id": "channel",
 							"type": "label",
 							"label": {
-								"en": "Channel",
-								"nl": "Kanaal"
+								"en": "Channel"
 							},
 							"value": ""
 						},

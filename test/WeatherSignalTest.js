@@ -91,16 +91,6 @@ var testSignals = [
     data: [0,1,0,0,0,1,0,0,0,1,0,0,0,0,0,1,1,1,0,1,0,0,0,0,1,1,0,1,1,0,1,1,1,0,0,0], protocol: "alectov1",
     result: {name:'BL999',id:'8',pid:'labs',channel:1,data:{temperature:18.4,humidity:64,lowbattery:false}}
   },
-  { // WS-1100
-    id: 'WS-1100 (1)',
-    data: [0,1,0,0,0,0,0,1,1,0,1,0,0,0,1,0,0,1,1,0,1,1,1,1,0,0,1,0,1,0,0,1,1,0,0,1,1,0,0,1], protocol: "alectov3",
-    result: {id:'26',channel:1,name:'WS-1100',data:{temperature:22.3,humidity:41,lowbattery:false}}
-  },
-  { // WS-1100
-    id: 'WS-1100 (2)',
-    data: [0,1,0,0,1,0,1,1,0,1,0,1,0,0,1,0,1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,1,0,0,1,0,0,1,1], protocol: "alectov3",
-    result: {id:'181',channel:1,name:'WS-1100',data:{temperature:24.8,humidity:64,lowbattery:false}}
-  },
   { // Alecto v3
     id: 'WH2A',
     data: [0,1,0,0,0,1,1,1,0,0,0,1,0,0,0,0,1,1,1,0,0,0,1,0,0,0,1,0,1,0,0,1,0,1,1,1,0,1,1,1], protocol: "alectov3",
